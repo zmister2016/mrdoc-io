@@ -1,0 +1,30 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'MrDoc'
+
+theme = ["github.com/google/docsy"]
+
+copyright = "©2018–2025 zmister"
+
+[[menu.main]]
+    name = "Blog"
+    weight = 30
+    url = "/blog/"
+
+
+[[menu.main]]
+    name = "GitHub"
+    weight = 50
+    url = "https://github.com/zmister2016/mrdoc/"
+    pre = "<i class='fa-brands fa-github'></i>"
+
+[module]
+  proxy = "direct"
+  # uncomment line below for temporary local development of module
+  # replacements = "github.com/google/docsy -> ../../docsy"
+  [module.hugoVersion]
+    extended = true
+    min = "0.73.0"
+  [[module.imports]]
+    path = "github.com/google/docsy"
+    disable = false

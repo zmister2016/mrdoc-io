@@ -1,0 +1,97 @@
+---
+title: MrDoc
+type: blocks
+---
+
+{{< blocks/cover title="MrDoc" image_anchor="top" height="full" >}}
+<p class="mt-6">A Self-Host KnowledgeBase And Wiki Software!</p>
+<p>
+  <a class="btn btn-lg btn-primary me-3 mb-4" href="/docs/">
+    Learn More <i class="fas fa-arrow-alt-circle-right ms-2"></i>
+  </a>
+  <a class="btn btn-lg btn-secondary me-3 mb-4" href="https://github.com/zmister2016/mrdoc">
+    Download <i class="fab fa-github ms-2 "></i>
+  </a>
+</p>
+{{< blocks/link-down color="info" >}}
+{{< /blocks/cover >}}
+
+
+{{% blocks/lead color="dark" %}}
+MrDoc is a self-hostable online documentation and knowledge base system designed for individuals and teams. It helps users efficiently create, manage, and share knowledge. Centered on the web platform, MrDoc also offers desktop and mobile clients, an Obsidian plugin, and a browser extension—enabling multi-platform, cross-device data synchronization and collaborative editing.
+{{% /blocks/lead %}}
+
+
+{{% blocks/section color="white" type="row" %}}
+  <h2 style="text-align: center;">Product Feature </h2>
+
+  {{% blocks/feature icon="fa-lightbulb" title="Write" %}}
+  It supports creating online text documents, online spreadsheets, online Office documents (via OnlyOffice), online mind maps, and online Drawio diagrams, making document creation simple and efficient.
+  {{% /blocks/feature %}}
+
+
+  {{% blocks/feature icon="fab fa-github" title="Read" %}}
+  Two-column reading: quickly view and select directories in the left column, while browsing the main content of the document on the right. Read documents like a book, delivering an exceptional reading experience.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Permission Control" %}}
+  It supports controlling the browsing permissions, collaboration permissions, and user creation rights for collections and documents through multiple methods, allowing for flexible and granular permission management.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Import and Export" %}}
+  Built on an open text format, it guarantees data liberation through seamless import and export, making product migration effortless.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Third-party Authentication" %}}
+  Third-party authentication integration is supported, including DingTalk, Enterprise WeChat, LDAP, OIDC, and WeChat Web Authorization. It also allows for user import from these systems, facilitating seamless system integration.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Office File Support" %}}
+  By integrating OnlyOffice, users can now edit Word, Excel, PPT, and other Office documents directly within MrDoc.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="AI Support" %}}
+  It integrates with the Dify AI framework and third-party AI APIs, enabling you to fuel LLMs with your knowledge base and tap into their powerful capabilities.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Cross-Platform Support" %}}
+  It integrates with the Dify AI framework and third-party AI APIs, enabling you to fuel LLMs with your knowledge base and tap into their powerful capabilities.  
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Self-Hosted Deployment" %}}
+  Deploy it on your infrastructure—on public, private, or isolated networks. You maintain sovereign control of your data, with no worries about privacy, leaks, or SaaS sunsets.  
+  {{% /blocks/feature %}}
+
+{{% /blocks/section %}}
+
+
+{{% blocks/section type="row" %}}
+This is the second section
+{.h1 .text-center}
+{{% /blocks/section %}}
+
+
+{{% blocks/section type="row" %}}
+
+  {{% blocks/feature icon="fab fa-app-store-ios" title="Download **from AppStore**" %}}
+  Get the Goldydocs app!
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-github" title="Contributions welcome!"
+      url="https://github.com/google/docsy-example" %}}
+  We do a [Pull Request](https://github.com/google/docsy-example/pulls)
+  contributions workflow on **GitHub**. New users are always welcome!
+  {{% /blocks/feature %}}
+
+  {{% blocks/feature icon="fab fa-twitter" title="Follow us on Twitter!"
+      url="https://twitter.com/GoHugoIO" %}}
+  For announcement of latest features etc.
+  {{% /blocks/feature %}}
+
+{{% /blocks/section %}}
+
+
+{{% blocks/section %}}
+This is the another section
+{.h1 .text-center}
+{{% /blocks/section %}}
